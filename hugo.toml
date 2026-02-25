@@ -1,0 +1,7 @@
+baseURL = 'https://danieljcrowson.pages.dev/'
+languageCode = 'en-us'
+title = 'Daniel Crowson'
+theme = "PaperMod"
+
+[params]
+  author = "Daniel Crowson"
